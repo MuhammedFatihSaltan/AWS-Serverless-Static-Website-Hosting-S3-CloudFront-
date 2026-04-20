@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staj Projesi | Cloud + DevOps</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">☁️ Cloud Junior</div>
+            <div class="nav-links">
+                <a href="#home">Ana Sayfa</a>
+                <a href="#projects">Projeler</a>
+                <a href="#skills">Yetenekler</a>
+                <a href="#contact">İletişim</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Merhaba, Ben Junior Cloud Mühendisi <span class="highlight">Fatih</span></h1>
+            <p>AWS | Docker | Kubernetes | Terraform | CI/CD</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="welcomeBtn">Bana Merhaba De</button>
+                <button class="btn btn-secondary" id="techBtn">Teknolojileri Göster</button>
+            </div>
+            <div id="messageBox" class="message-box"></div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>📍 Projelerim</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>📦 S3 + CloudFront</h3>
+                    <p>Statik web sitesi hosting, CDN ve HTTPS ile güvenli yayınlama.</p>
+                    <span class="tech-tag">AWS S3</span>
+                    <span class="tech-tag">CloudFront</span>
+                </div>
+                <div class="project-card">
+                    <h3>🐳 Docker Compose</h3>
+                    <p>Node.js + PostgreSQL + Redis ile çoklu servis ortamı.</p>
+                    <span class="tech-tag">Docker</span>
+                    <span class="tech-tag">Compose</span>
+                </div>
+                <div class="project-card">
+                    <h3>🏗️ Terraform IaC</h3>
+                    <p>VPC, EC2, RDS kaynaklarını kod ile oluşturma.</p>
+                    <span class="tech-tag">Terraform</span>
+                    <span class="tech-tag">AWS</span>
+                </div>
+                <div class="project-card">
+                    <h3>⚙️ CI/CD Pipeline</h3>
+                    <p>GitHub Actions ile otomatik build & deploy.</p>
+                    <span class="tech-tag">GitHub Actions</span>
+                    <span class="tech-tag">CI/CD</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2>🛠️ Teknolojilerim</h2>
+            <div class="skills-container">
+                <div class="skill-item">
+                    <span>AWS</span>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 75%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span>Docker</span>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 70%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span>Terraform</span>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 65%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span>Linux / Bash</span>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span>Git / GitHub</span>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>📫 İletişim</h2>
+            <div class="contact-info">
+                <p>📧 fthsltn23@gmail.com</p>
+                <p>🔗 <a href="https://github.com/MuhammedFatihSaltan" target="_blank">GitHub</a> | <a href="https://www.linkedin.com/in/fatih-saltan/?skipRedirect=true" target="_blank">LinkedIn</a></p>
+                <div class="visit-counter">
+                    <p>🌟 Bu site <span id="visitCount">0</span> kez ziyaret edildi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Cloud Staj Projesi | S3 + CloudFront ile yayınlanmıştır</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
